@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamSphere - Online Examination Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== PAGE 1: LOGIN ==================== -->
+    <section id="login-page" class="auth-wrapper">
+        <div class="auth-card">
+            <div class="brand-header">
+                <div class="brand-badge">ES</div>
+                <h1>ExamSphere</h1>
+                <p class="subtitle">Online Examination Management System</p>
+            </div>
+
+            <h2>Student Login</h2>
+            <div id="login-message" class="alert hidden"></div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-username">Username</label>
+                    <input type="text" id="login-username" name="username" placeholder="Enter your username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" placeholder="Enter your password (8-16 chars)" required>
+                </div>
+
+                <div class="auth-actions">
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                    <button type="button" id="go-to-register-btn" class="btn btn-outline btn-full">Create Account</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 2: CREATE ACCOUNT ==================== -->
+    <section id="register-page" class="auth-wrapper hidden">
+        <div class="auth-card">
+            <div class="brand-header">
+                <div class="brand-badge">ES</div>
+                <h1>ExamSphere</h1>
+                <p class="subtitle">Online Examination Management System</p>
+            </div>
+
+            <h2>Create Account</h2>
+            <div id="register-message" class="alert hidden"></div>
+
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="reg-username">Username</label>
+                    <input type="text" id="reg-username" name="username" placeholder="Choose a unique username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" name="password" placeholder="8 to 16 characters" required>
+                    <small class="help-text">Password must be 8 to 16 characters long.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-confirm-password">Confirm Password</label>
+                    <input type="password" id="reg-confirm-password" name="confirmPassword" placeholder="Re-enter your password" required>
+                </div>
+
+                <div class="academic-note">
+                    <strong>Academic Note:</strong> For this college OOP demonstration, passwords are stored in plain text inside <code>users.txt</code>. In a real production system, passwords must always be hashed securely.
+                </div>
+
+                <div class="auth-actions">
+                    <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                    <button type="button" id="go-to-login-btn" class="btn btn-outline btn-full">Back to Login</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== DASHBOARD SHELL (PAGES 3, 4, 5) ==================== -->
+    <section id="dashboard-shell" class="dashboard-wrapper hidden">
+
+        <!-- Top Navigation Bar -->
+        <header class="top-nav">
+            <div class="top-nav-left">
+                <div class="brand-badge small">ES</div>
+                <span class="brand-title">ExamSphere</span>
+            </div>
+            <div class="top-nav-right">
+                <span class="user-pill">Student: <strong id="nav-username">User</strong></span>
+                <button type="button" id="logout-btn" class="btn btn-light">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard-body">
+            <!-- Left Sidebar Navigation -->
+            <aside class="sidebar">
+                <nav class="sidebar-nav">
+                    <button type="button" class="nav-item active" data-page="question-bank-page">
+                        Question Bank
+                    </button>
+                    <button type="button" class="nav-item" data-page="take-test-page">
+                        Take Test
+                    </button>
+                    <button type="button" class="nav-item" data-page="results-page">
+                        Results
+                    </button>
+                </nav>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+
+                <!-- ==================== PAGE 3: QUESTION BANK ==================== -->
+                <div id="question-bank-page" class="content-page">
+                    <div class="page-header">
+                        <h2>Question Bank (Study Material)</h2>
+                        <p>Study available subjects, topics, and questions with their correct answers highlighted before taking an exam.</p>
+                    </div>
+
+                    <div id="subjects-grid" class="subjects-grid">
+                        <!-- Subject cards rendered by script.js -->
+                    </div>
+
+                    <div id="question-browser-panel" class="card hidden">
+                        <div class="panel-header">
+                            <h3 id="browser-topic-title">Topic Questions</h3>
+                            <button type="button" id="close-browser-btn" class="btn btn-outline btn-sm">Close</button>
+                        </div>
+                        <div id="browser-questions-list" class="questions-list">
+                            <!-- Questions rendered here without answers -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PAGE 4: TAKE TEST ==================== -->
+                <div id="take-test-page" class="content-page hidden">
+                    <div class="page-header">
+                        <h2>Take Test</h2>
+                        <p>Select a subject, topic, and number of questions. Questions are randomly selected by Java.</p>
+                    </div>
+
+                    <!-- Test Setup Card -->
+                    <div id="test-setup-card" class="card">
+                        <h3>Configure Your Test</h3>
+                        <div id="test-setup-message" class="alert hidden"></div>
+
+                        <form id="start-test-form" class="test-setup-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="test-subject">Subject</label>
+                                    <select id="test-subject" name="subject" required>
+                                        <option value="">-- Select Subject --</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="test-topic">Topic</label>
+                                    <select id="test-topic" name="topic" required>
+                                        <option value="">-- Select Topic --</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="test-count">Number of Questions</label>
+                                    <select id="test-count" name="count" required>
+                                        <option value="">-- Select Count --</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <p class="test-rules-note">
+                                Rules: 1 mark per correct answer, 0 marks for incorrect answers. Passing percentage is 40%.
+                            </p>
+
+                            <button type="submit" class="btn btn-primary">Start Test</button>
+                        </form>
+                    </div>
+
+                    <!-- Active Test Questions Card -->
+                    <div id="active-test-card" class="card hidden">
+                        <div class="panel-header">
+                            <div>
+                                <h3 id="active-test-heading">Test in Progress</h3>
+                                <p id="active-test-subheading" class="muted-text"></p>
+                            </div>
+                        </div>
+
+                        <div id="test-submit-message" class="alert hidden"></div>
+
+                        <form id="submit-test-form">
+                            <div id="test-questions-container" class="questions-list">
+                                <!-- Randomized MCQ questions rendered here -->
+                            </div>
+
+                            <div class="test-submit-bar">
+                                <button type="submit" id="submit-test-btn" class="btn btn-primary">Submit Test</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Immediate Test Result Card -->
+                    <div id="test-result-card" class="card hidden">
+                        <h3>Examination Summary</h3>
+                        <div id="test-result-summary" class="result-summary-grid">
+                            <!-- Filled after Java evaluates the test -->
+                        </div>
+                        <div class="result-actions">
+                            <button type="button" id="take-another-test-btn" class="btn btn-primary">Take Another Test</button>
+                            <button type="button" id="view-all-results-btn" class="btn btn-outline">View All Results</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PAGE 5: RESULTS ==================== -->
+                <div id="results-page" class="content-page hidden">
+                    <div class="page-header">
+                        <h2>My Examination Results</h2>
+                        <p>Showing saved examination history for your account.</p>
+                    </div>
+
+                    <div class="card">
+                        <div id="results-empty" class="empty-state hidden">
+                            No examination results found yet. Go to <strong>Take Test</strong> to complete your first exam!
+                        </div>
+
+                        <div class="table-wrapper">
+                            <table id="results-table" class="results-table hidden">
+                                <thead>
+                                    <tr>
+                                        <th>Username</th>
+                                        <th>Subject</th>
+                                        <th>Topic</th>
+                                        <th>Total Questions</th>
+                                        <th>Correct Answers</th>
+                                        <th>Marks Obtained</th>
+                                        <th>Percentage</th>
+                                        <th>Status</th>
+                                        <th>Date &amp; Time</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="results-table-body">
+                                    <!-- Rows rendered by script.js -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

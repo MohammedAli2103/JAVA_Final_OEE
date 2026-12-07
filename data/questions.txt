@@ -1,0 +1,70 @@
+1|Java|OOP Concepts|Which OOP concept binds data and methods together into a single unit?|Inheritance|Encapsulation|Polymorphism|Abstraction|B
+2|Java|OOP Concepts|Which keyword is used to create an object from a class in Java?|class|create|new|object|C
+3|Java|OOP Concepts|Which access modifier restricts access to members within the same class only?|public|protected|default|private|D
+4|Java|OOP Concepts|What is the primary purpose of a constructor in Java?|To initialize an object|To destroy an object|To import packages|To handle exceptions|A
+5|Java|OOP Concepts|Which OOP concept hides internal implementation details and shows only essential features?|Encapsulation|Abstraction|Overloading|Composition|B
+6|Java|OOP Concepts|Which keyword refers to the current object instance inside a method or constructor?|super|self|this|current|C
+7|Java|OOP Concepts|What is a class in Java?|A runtime variable|A blueprint for creating objects|A memory address|A type of loop|B
+8|Java|OOP Concepts|Which keyword allows a variable or method to belong to the class rather than any object?|final|static|abstract|void|B
+9|Java|OOP Concepts|What does a getter method do in Encapsulation?|Deletes a private field|Returns the value of a private field|Compiles the class|Creates a subclass|B
+10|Java|OOP Concepts|Which Java feature automatically frees memory of unused objects?|Manual Pointer Free|Garbage Collection|Method Overloading|Static Binding|B
+11|Java|Inheritance|Which keyword is used by a subclass to inherit from a superclass in Java?|implements|inherits|extends|super|C
+12|Java|Inheritance|Which keyword is used to call the parent class constructor from a child class?|this|parent|base|super|D
+13|Java|Inheritance|What type of inheritance is NOT directly supported through classes in Java?|Single inheritance|Multilevel inheritance|Hierarchical inheritance|Multiple inheritance|D
+14|Java|Inheritance|Which class is the ultimate parent class of all classes in Java?|System|Object|Main|Class|B
+15|Java|Inheritance|What happens when a class is declared with the final keyword?|It cannot be inherited|It cannot have methods|It cannot have variables|It becomes abstract|A
+16|Java|Inheritance|Which relationship does inheritance represent in Object-Oriented Programming?|HAS-A relationship|IS-A relationship|USES-A relationship|PART-OF relationship|B
+17|Java|Inheritance|When one class inherits from another class, and a third class inherits from the second, it is called:|Single inheritance|Hierarchical inheritance|Multilevel inheritance|Hybrid inheritance|C
+18|Java|Inheritance|Which keyword is used by a class to inherit an interface in Java?|extends|implements|inherits|interface|B
+19|Java|Inheritance|Which members of a superclass are NOT directly accessible in a subclass?|public members|protected members|private members|static public members|C
+20|Java|Inheritance|Which access modifier allows subclass access even if the subclass is in another package?|private|default|protected|package-private|C
+21|Java|Polymorphism|Method overloading in Java is an example of which type of polymorphism?|Runtime polymorphism|Compile-time polymorphism|Dynamic binding|Multiple inheritance|B
+22|Java|Polymorphism|Method overriding occurs when a subclass defines a method with the same signature as:|Another method in the same class|A private variable|A method in its superclass|A constructor|C
+23|Java|Polymorphism|Which annotation is recommended when overriding a method from a parent class?|@Overload|@Override|@Virtual|@Super|B
+24|Java|Polymorphism|In method overloading, methods in the same class must differ in their:|Return type only|Access modifier|Parameter list|Method name|C
+25|Java|Polymorphism|Which method cannot be overridden in a Java subclass?|Public non-final method|Protected method|Static or final method|Abstract method|C
+26|Java|Polymorphism|Runtime polymorphism in Java is achieved through:|Method overloading|Method overriding and dynamic method dispatch|Constructor chaining|Variable shadowing|B
+27|Java|Polymorphism|What does the word Polymorphism literally mean?|Single form|Hidden data|Many forms|Code copy|C
+28|Java|Polymorphism|Can constructors be overloaded in a Java class?|No, never|Yes, by changing parameter lists|Only in abstract classes|Only if declared static|B
+29|Java|Polymorphism|When a superclass reference points to a subclass object and calls an overridden method, which version runs?|Superclass method|Subclass method|Both methods|Compilation fails|B
+30|Java|Polymorphism|Which operator in Java can be used to check an object type before casting?|typeof|instanceof|isClass|extends|B
+31|Java|Exception Handling|Which block is used to wrap code that might throw an exception?|catch|try|finally|throw|B
+32|Java|Exception Handling|Which block always executes whether an exception occurs or not?|try|catch|finally|throws|C
+33|Java|Exception Handling|Which keyword is used inside a method to explicitly throw an exception object?|throws|throw|catch|raise|B
+34|Java|Exception Handling|Which exception occurs when a program tries to divide an integer by zero?|NullPointerException|IOException|ArithmeticException|ArrayIndexOutOfBoundsException|C
+35|Java|Exception Handling|What is the parent class of all checked and unchecked exceptions in Java?|Exception|Throwable|Error|RuntimeException|B
+36|Java|Exception Handling|Which keyword is used in a method signature to declare that the method may pass an exception to its caller?|throw|throws|catch|try|B
+37|Java|Exception Handling|Which exception is thrown when accessing an array with an invalid index?|NullPointerException|NumberFormatException|ArrayIndexOutOfBoundsException|ClassCastException|C
+38|Java|Exception Handling|Which exception occurs when calling a method on an object reference that is null?|NullPointerException|ArithmeticException|IOException|IllegalStateException|A
+39|Java|Exception Handling|Checked exceptions in Java are checked at:|Runtime only|Compile time|System shutdown|Linking time only|B
+40|Java|Exception Handling|When using multiple catch blocks, which exception type must be caught first?|General Exception class|Throwable class|More specific subclass exceptions|Any random order|C
+41|Operating Systems|Process Management|What is a program in execution called in an Operating System?|Thread|Process|File|Interrupt|B
+42|Operating Systems|Process Management|Which data structure stores complete information about a process?|File Allocation Table|Page Table|Process Control Block|Interrupt Vector|C
+43|Operating Systems|Process Management|What is the state of a process when it is waiting for an I/O operation to complete?|Running|Ready|Waiting or Blocked|Terminated|C
+44|Operating Systems|Process Management|Switching the CPU from one process to another by saving and restoring state is called:|Context Switching|Paging|Swapping|Spooling|A
+45|Operating Systems|Process Management|Which system call is commonly used in UNIX to create a new child process?|exec()|wait()|fork()|exit()|C
+46|Operating Systems|Process Management|What is a lightweight process that shares code and data sections with peer threads?|Kernel|Thread|Semaphore|Daemon|B
+47|Operating Systems|Process Management|Which scheduler selects a process from the ready queue and allocates the CPU to it?|Long-term scheduler|Short-term scheduler|Device driver|Linker|B
+48|Operating Systems|Process Management|A process that has finished execution but still has an entry in the process table is called:|Orphan process|Zombie process|Daemon process|Ready process|B
+49|Operating Systems|Process Management|Which situation occurs when two or more processes wait forever for resources held by each other?|Starvation|Paging|Deadlock|Thrashing|C
+50|Operating Systems|Process Management|Which synchronization tool uses wait() and signal() integer operations to coordinate processes?|Deadlock|Semaphore|Page Frame|Interrupt|B
+51|Operating Systems|Memory Management|Which memory management scheme divides physical memory into fixed-size blocks called frames?|Segmentation|Paging|Compaction|Overlaying|B
+52|Operating Systems|Memory Management|What happens when a process tries to access a page not currently in main memory?|Segmentation Fault|Page Fault|Deadlock|Thrashing|B
+53|Operating Systems|Memory Management|Which allocation strategy picks the smallest free memory hole that is large enough?|First Fit|Worst Fit|Best Fit|Next Fit|C
+54|Operating Systems|Memory Management|Excessive paging activity that leaves little time for actual execution is known as:|Fragmentation|Thrashing|Swapping|Deadlock|B
+55|Operating Systems|Memory Management|Which hardware component translates virtual addresses into physical addresses?|ALU|Control Unit|Memory Management Unit|Cache Controller|C
+56|Operating Systems|Memory Management|What are fixed-size blocks of logical memory called in paging?|Frames|Segments|Pages|Clusters|C
+57|Operating Systems|Memory Management|Which page replacement algorithm replaces the page that has not been used for the longest time?|FIFO|LRU|Optimal|Random|B
+58|Operating Systems|Memory Management|What is unused memory inside an allocated fixed partition called?|External Fragmentation|Internal Fragmentation|Swapping|Compaction|B
+59|Operating Systems|Memory Management|Which technique allows execution of a process that is not completely in main memory?|Contiguous Allocation|Virtual Memory|Static Linking|Batch Processing|B
+60|Operating Systems|Memory Management|Which memory allocation strategy allocates the first free hole that is large enough?|Best Fit|Worst Fit|First Fit|Random Fit|C
+61|Operating Systems|CPU Scheduling|Which CPU scheduling algorithm assigns the CPU to the process that arrives first?|SJF|Round Robin|FCFS|Priority Scheduling|C
+62|Operating Systems|CPU Scheduling|Which scheduling algorithm uses a fixed time quantum for each process?|FCFS|Round Robin|Shortest Job First|Multilevel Queue|B
+63|Operating Systems|CPU Scheduling|Which scheduling algorithm gives minimum average waiting time for a given set of processes?|FCFS|Round Robin|Shortest Job First|Priority|C
+64|Operating Systems|CPU Scheduling|What problem can occur in Priority Scheduling when low-priority processes wait indefinitely?|Deadlock|Starvation|Thrashing|Fragmentation|B
+65|Operating Systems|CPU Scheduling|Which technique gradually increases the priority of processes that wait for a long time?|Paging|Aging|Spooling|Compaction|B
+66|Operating Systems|CPU Scheduling|What is the total time from process submission to process completion called?|Waiting Time|Response Time|Turnaround Time|Burst Time|C
+67|Operating Systems|CPU Scheduling|Which scheduling algorithm is non-preemptive by default?|Round Robin|FCFS|SRTF|Preemptive Priority|B
+68|Operating Systems|CPU Scheduling|In FCFS scheduling, when short processes wait behind one very long CPU-bound process, it is called:|Thrashing|Convoy Effect|Belady Anomaly|Priority Inversion|B
+69|Operating Systems|CPU Scheduling|What is the preemptive version of Shortest Job First (SJF) scheduling called?|FCFS|Round Robin|Shortest Remaining Time First|Multilevel Feedback|C
+70|Operating Systems|CPU Scheduling|Which metric measures the number of processes completed per unit of time?|Latency|Throughput|Waiting Time|Context Switch Time|B
